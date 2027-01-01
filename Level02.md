@@ -1,4 +1,4 @@
-# Bandit Level 0 → Level 1
+# Bandit Level 2
 
 ## Goal
 Find the password stored in a file named `readme` in the home directory, then use SSH on port `2220` to log in as `bandit1`.
