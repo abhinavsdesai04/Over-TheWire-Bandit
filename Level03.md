@@ -1,4 +1,4 @@
-# Bandit Level 1 → Level 2
+# Bandit Level 3
 
 ## Goal
 Read the password stored in a file named `-` located in the home directory, then use SSH on port `2220` to log in as `bandit2`.
