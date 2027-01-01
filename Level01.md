@@ -12,8 +12,9 @@ Personal study notes, Linux command-line takeaways, and level-by-level walkthrou
   ```bash
   ssh bandit<LEVEL>@bandit.labs.overthewire.org -p 2220
 
+<img width="729" height="568" alt="Screenshot 2027-01-01 113027" src="https://github.com/user-attachments/assets/b654b217-66ef-403c-a6a8-cb9cb0e5e9bf" />
 
-  <img width="729" height="568" alt="image" src="https://github.com/user-attachments/assets/e4d18161-d2ba-4464-8a7e-2f7d5b1e48fe" />
+<img width="699" height="564" alt="image" src="https://github.com/user-attachments/assets/658b999c-4908-4845-8e63-3fdd3b8aa099" />
 
 
 
